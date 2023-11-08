@@ -1,2 +1,2 @@
 * [Home](https://github.com/LEDS/pinkpepperqualifier/wiki)
-* [Módulos](https://github.com/LEDS/pinkpepperqualifier/wiki/Modulos)
+* [Módulos](https://github.com/LEDS/pinkpepperqualifier/wiki/M%C3%B3dulos)
