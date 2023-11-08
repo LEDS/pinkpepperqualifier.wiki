@@ -1,0 +1,1 @@
+# Aqui será especificada a documentação do Metabase
