@@ -1,4 +1,5 @@
-# Módulos da aplicação
+A seguir serão descritos os módulos programados em Python que compõem a solução Pink.
 
-Na seção de Módulos Python do nosso projeto, você encontrará informações detalhadas sobre os diversos componentes que compõem nossa aplicação, destacando suas funcionalidades e interconexões. Este recurso oferece uma visão abrangente de como esses módulos contribuem para o funcionamento do projeto, incluindo práticas recomendadas de organização de código.
+Inicialmente, é feita a conexão com o banco de dados MySQL que, em nosso caso, está rodando localmente via Docker. Para isso, foi construído um módulo específico.
 
+Neste módulo, nós realizamos a conexão com o banco via biblioteca MySQL e usamos um arquivo de environment para salvar senhas de modo que não fique visível ao usuário.
